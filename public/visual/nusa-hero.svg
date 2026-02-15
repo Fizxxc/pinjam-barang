@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F7F3EC"/>
+      <stop offset="1" stop-color="#E7DCCB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#4E7C7A" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#3E4C6D" stop-opacity="0.80"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <path d="M450 90c120 92 180 230 180 360 0 120-64 200-180 230-116-30-180-110-180-230 0-130 60-268 180-360z"
+        fill="url(#accent)" opacity="0.16"/>
+  <path d="M450 130c96 80 144 200 144 318 0 106-52 176-144 202-92-26-144-96-144-202 0-118 48-238 144-318z"
+        fill="url(#accent)" opacity="0.22"/>
+  <g fill="none" stroke="#3E4C6D" stroke-opacity="0.14" stroke-width="3" stroke-linecap="round">
+    <path d="M300 240c60 40 120 40 180 0 60-40 120-40 180 0"/>
+    <path d="M300 290c60 40 120 40 180 0 60-40 120-40 180 0"/>
+    <path d="M300 340c60 40 120 40 180 0 60-40 120-40 180 0"/>
+  </g>
+  <g fill="#B86B55" opacity="0.18">
+    <circle cx="220" cy="520" r="10"/><circle cx="680" cy="520" r="10"/>
+    <circle cx="260" cy="560" r="6"/><circle cx="640" cy="560" r="6"/>
+  </g>
+</svg>
